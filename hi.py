@@ -1,7 +1,1 @@
-print("Hi")
-name = input("Siapa Namamu? ")
-print("hi " + name)
-print("whats up!!! " + name + " can you help me with me my homework? ")
-reply1 = input()
-print("you know what maybe ill do it on my own")
-print("see ya then")
+print("this version has been droppped :(")
