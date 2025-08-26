@@ -1,6 +1,3 @@
 bye bye
 
 ONTA IS HERE
-
-#devlogs
-in this 0.3 version nothing much will changed since ill only take over the project, in the next update we will actually add something
